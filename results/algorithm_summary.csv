@@ -1,0 +1,5 @@
+algorithm_name,solved,optimal_routes,median_cost_ratio,mean_cost_ratio,worst_cost_ratio,median_expanded_solved,median_runtime_ms_all
+BFS,18,10,1.000000,1.413904,5.700000,349.000000,0.280597
+Dijkstra,18,18,1.000000,1.000000,1.000000,349.000000,0.428555
+Greedy Best-First,18,1,1.289526,1.592582,5.700000,54.500000,0.131242
+A*,18,18,1.000000,1.000000,1.000000,227.500000,0.425900

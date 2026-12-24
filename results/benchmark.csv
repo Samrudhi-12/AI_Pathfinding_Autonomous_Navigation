@@ -1,0 +1,89 @@
+scenario,kind,rows,cols,algorithm,found,steps,cost,expanded,median_ms,algorithm_name,dijkstra_found,optimal_cost,cost_ratio
+open_floor,uniform,12,12,bfs,True,18.000000,18.000000,140,0.158959,BFS,True,18.000000,1.000000
+open_floor,uniform,12,12,dijkstra,True,18.000000,18.000000,140,0.274396,Dijkstra,True,18.000000,1.000000
+open_floor,uniform,12,12,greedy,True,18.000000,18.000000,19,0.061315,Greedy Best-First,True,18.000000,1.000000
+open_floor,uniform,12,12,astar,True,18.000000,18.000000,100,0.221747,A*,True,18.000000,1.000000
+warehouse,weighted,15,20,bfs,True,29.000000,29.000000,258,0.305625,BFS,True,29.000000,1.000000
+warehouse,weighted,15,20,dijkstra,True,29.000000,29.000000,258,0.482907,Dijkstra,True,29.000000,1.000000
+warehouse,weighted,15,20,greedy,True,41.000000,49.000000,70,0.175350,Greedy Best-First,True,29.000000,1.689655
+warehouse,weighted,15,20,astar,True,29.000000,29.000000,195,0.420390,A*,True,29.000000,1.000000
+expensive_shortcut,weighted,5,9,bfs,True,8.000000,57.000000,35,0.043622,BFS,True,10.000000,5.700000
+expensive_shortcut,weighted,5,9,dijkstra,True,10.000000,10.000000,38,0.070833,Dijkstra,True,10.000000,1.000000
+expensive_shortcut,weighted,5,9,greedy,True,8.000000,57.000000,9,0.026449,Greedy Best-First,True,10.000000,5.700000
+expensive_shortcut,weighted,5,9,astar,True,10.000000,10.000000,20,0.055554,A*,True,10.000000,1.000000
+unreachable,blocked,9,9,bfs,False,,,36,0.048181,BFS,False,,
+unreachable,blocked,9,9,dijkstra,False,,,36,0.063950,Dijkstra,False,,
+unreachable,blocked,9,9,greedy,False,,,36,0.057158,Greedy Best-First,False,,
+unreachable,blocked,9,9,astar,False,,,36,0.073558,A*,False,,
+random_01,uniform,16,16,bfs,True,30.000000,30.000000,207,0.227528,BFS,True,30.000000,1.000000
+random_01,uniform,16,16,dijkstra,True,30.000000,30.000000,207,0.340080,Dijkstra,True,30.000000,1.000000
+random_01,uniform,16,16,greedy,True,32.000000,32.000000,35,0.090229,Greedy Best-First,True,30.000000,1.066667
+random_01,uniform,16,16,astar,True,30.000000,30.000000,166,0.322736,A*,True,30.000000,1.000000
+random_02,weighted,24,24,bfs,True,46.000000,86.000000,469,0.585852,BFS,True,64.000000,1.343750
+random_02,weighted,24,24,dijkstra,True,50.000000,64.000000,464,0.904510,Dijkstra,True,64.000000,1.000000
+random_02,weighted,24,24,greedy,True,52.000000,104.000000,54,0.161984,Greedy Best-First,True,64.000000,1.625000
+random_02,weighted,24,24,astar,True,52.000000,64.000000,396,0.954504,A*,True,64.000000,1.000000
+random_03,uniform,32,32,bfs,True,62.000000,62.000000,826,1.084037,BFS,True,62.000000,1.000000
+random_03,uniform,32,32,dijkstra,True,62.000000,62.000000,826,1.527941,Dijkstra,True,62.000000,1.000000
+random_03,uniform,32,32,greedy,True,76.000000,76.000000,106,0.278614,Greedy Best-First,True,62.000000,1.225806
+random_03,uniform,32,32,astar,True,62.000000,62.000000,596,1.551155,A*,True,62.000000,1.000000
+random_04,weighted,16,16,bfs,True,30.000000,64.000000,211,0.255570,BFS,True,42.000000,1.523810
+random_04,weighted,16,16,dijkstra,True,30.000000,42.000000,211,0.374204,Dijkstra,True,42.000000,1.000000
+random_04,weighted,16,16,greedy,True,30.000000,64.000000,34,0.085751,Greedy Best-First,True,42.000000,1.523810
+random_04,weighted,16,16,astar,True,30.000000,42.000000,145,0.340360,A*,True,42.000000,1.000000
+random_05,uniform,24,24,bfs,True,46.000000,46.000000,446,0.553871,BFS,True,46.000000,1.000000
+random_05,uniform,24,24,dijkstra,True,46.000000,46.000000,446,0.995469,Dijkstra,True,46.000000,1.000000
+random_05,uniform,24,24,greedy,True,58.000000,58.000000,69,0.175529,Greedy Best-First,True,46.000000,1.260870
+random_05,uniform,24,24,astar,True,46.000000,46.000000,259,0.582705,A*,True,46.000000,1.000000
+random_06,weighted,32,32,bfs,True,62.000000,118.000000,801,1.007253,BFS,True,92.000000,1.282609
+random_06,weighted,32,32,dijkstra,True,64.000000,92.000000,797,1.513354,Dijkstra,True,92.000000,1.000000
+random_06,weighted,32,32,greedy,True,66.000000,144.000000,72,0.318879,Greedy Best-First,True,92.000000,1.565217
+random_06,weighted,32,32,astar,True,66.000000,92.000000,720,1.767682,A*,True,92.000000,1.000000
+random_07,uniform,16,16,bfs,True,30.000000,30.000000,173,0.216056,BFS,True,30.000000,1.000000
+random_07,uniform,16,16,dijkstra,True,30.000000,30.000000,173,0.300063,Dijkstra,True,30.000000,1.000000
+random_07,uniform,16,16,greedy,True,34.000000,34.000000,37,0.090660,Greedy Best-First,True,30.000000,1.133333
+random_07,uniform,16,16,astar,True,30.000000,30.000000,108,0.221707,A*,True,30.000000,1.000000
+random_08,weighted,24,24,bfs,False,,,4,0.058270,BFS,False,,
+random_08,weighted,24,24,dijkstra,False,,,4,0.132129,Dijkstra,False,,
+random_08,weighted,24,24,greedy,False,,,4,0.084449,Greedy Best-First,False,,
+random_08,weighted,24,24,astar,False,,,4,0.063559,A*,False,,
+random_09,uniform,32,32,bfs,True,62.000000,62.000000,835,1.274555,BFS,True,62.000000,1.000000
+random_09,uniform,32,32,dijkstra,True,62.000000,62.000000,835,1.771759,Dijkstra,True,62.000000,1.000000
+random_09,uniform,32,32,greedy,True,72.000000,72.000000,83,0.280107,Greedy Best-First,True,62.000000,1.161290
+random_09,uniform,32,32,astar,True,62.000000,62.000000,420,0.971005,A*,True,62.000000,1.000000
+random_10,weighted,16,16,bfs,True,30.000000,68.000000,203,0.230333,BFS,True,50.000000,1.360000
+random_10,weighted,16,16,dijkstra,True,30.000000,50.000000,203,0.345119,Dijkstra,True,50.000000,1.000000
+random_10,weighted,16,16,greedy,True,34.000000,80.000000,35,0.089659,Greedy Best-First,True,50.000000,1.600000
+random_10,weighted,16,16,astar,True,30.000000,50.000000,196,0.431410,A*,True,50.000000,1.000000
+random_11,uniform,24,24,bfs,False,,,9,0.062167,BFS,False,,
+random_11,uniform,24,24,dijkstra,False,,,9,0.066495,Dijkstra,False,,
+random_11,uniform,24,24,greedy,False,,,9,0.066414,Greedy Best-First,False,,
+random_11,uniform,24,24,astar,False,,,9,0.072537,A*,False,,
+random_12,weighted,32,32,bfs,True,62.000000,142.000000,813,1.591481,BFS,True,96.000000,1.479167
+random_12,weighted,32,32,dijkstra,True,64.000000,96.000000,813,1.519936,Dijkstra,True,96.000000,1.000000
+random_12,weighted,32,32,greedy,True,74.000000,174.000000,86,0.274426,Greedy Best-First,True,96.000000,1.812500
+random_12,weighted,32,32,astar,True,64.000000,96.000000,774,1.662614,A*,True,96.000000,1.000000
+random_13,uniform,16,16,bfs,True,30.000000,30.000000,201,0.240913,BFS,True,30.000000,1.000000
+random_13,uniform,16,16,dijkstra,True,30.000000,30.000000,201,0.358654,Dijkstra,True,30.000000,1.000000
+random_13,uniform,16,16,greedy,True,32.000000,32.000000,50,0.110277,Greedy Best-First,True,30.000000,1.066667
+random_13,uniform,16,16,astar,True,30.000000,30.000000,169,0.337374,A*,True,30.000000,1.000000
+random_14,weighted,24,24,bfs,False,,,473,0.565603,BFS,False,,
+random_14,weighted,24,24,dijkstra,False,,,473,0.927463,Dijkstra,False,,
+random_14,weighted,24,24,greedy,False,,,473,0.936029,Greedy Best-First,False,,
+random_14,weighted,24,24,astar,False,,,473,0.982576,A*,False,,
+random_15,uniform,32,32,bfs,True,64.000000,64.000000,836,0.986353,BFS,True,64.000000,1.000000
+random_15,uniform,32,32,dijkstra,True,64.000000,64.000000,836,1.574408,Dijkstra,True,64.000000,1.000000
+random_15,uniform,32,32,greedy,True,80.000000,80.000000,99,0.270719,Greedy Best-First,True,64.000000,1.250000
+random_15,uniform,32,32,astar,True,64.000000,64.000000,672,1.458451,A*,True,64.000000,1.000000
+random_16,weighted,16,16,bfs,True,30.000000,62.000000,200,0.218230,BFS,True,44.000000,1.409091
+random_16,weighted,16,16,dijkstra,True,30.000000,44.000000,195,0.364304,Dijkstra,True,44.000000,1.000000
+random_16,weighted,16,16,greedy,True,32.000000,58.000000,35,0.091032,Greedy Best-First,True,44.000000,1.318182
+random_16,weighted,16,16,astar,True,30.000000,44.000000,141,0.371848,A*,True,44.000000,1.000000
+random_17,uniform,24,24,bfs,True,46.000000,46.000000,440,0.563779,BFS,True,46.000000,1.000000
+random_17,uniform,24,24,dijkstra,True,46.000000,46.000000,440,0.766540,Dijkstra,True,46.000000,1.000000
+random_17,uniform,24,24,greedy,True,52.000000,52.000000,55,0.152206,Greedy Best-First,True,46.000000,1.130435
+random_17,uniform,24,24,astar,True,46.000000,46.000000,267,0.567126,A*,True,46.000000,1.000000
+random_18,weighted,32,32,bfs,True,62.000000,146.000000,767,0.961837,BFS,True,108.000000,1.351852
+random_18,weighted,32,32,dijkstra,True,62.000000,108.000000,765,1.453301,Dijkstra,True,108.000000,1.000000
+random_18,weighted,32,32,greedy,True,70.000000,166.000000,90,0.243056,Greedy Best-First,True,108.000000,1.537037
+random_18,weighted,32,32,astar,True,62.000000,108.000000,738,1.523483,A*,True,108.000000,1.000000

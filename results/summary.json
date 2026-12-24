@@ -1,0 +1,77 @@
+{
+  "scenarios": 22,
+  "benchmark_pairs": 88,
+  "repeats": 5,
+  "reachable": 18,
+  "unreachable": 4,
+  "astar_matches_dijkstra_all_scenarios": true,
+  "astar_expanded_fewer": 18,
+  "shortcut": {
+    "bfs": {
+      "algorithm": "bfs",
+      "found": true,
+      "steps": 8,
+      "cost": 57,
+      "expanded": 35
+    },
+    "dijkstra": {
+      "algorithm": "dijkstra",
+      "found": true,
+      "steps": 10,
+      "cost": 10,
+      "expanded": 38
+    },
+    "greedy": {
+      "algorithm": "greedy",
+      "found": true,
+      "steps": 8,
+      "cost": 57,
+      "expanded": 9
+    },
+    "astar": {
+      "algorithm": "astar",
+      "found": true,
+      "steps": 10,
+      "cost": 10,
+      "expanded": 20
+    }
+  },
+  "algorithm_summary": {
+    "BFS": {
+      "solved": 18,
+      "optimal_routes": 10,
+      "median_cost_ratio": 1.0,
+      "mean_cost_ratio": 1.413904,
+      "worst_cost_ratio": 5.7,
+      "median_expanded_solved": 349.0,
+      "median_runtime_ms_all": 0.280598
+    },
+    "Dijkstra": {
+      "solved": 18,
+      "optimal_routes": 18,
+      "median_cost_ratio": 1.0,
+      "mean_cost_ratio": 1.0,
+      "worst_cost_ratio": 1.0,
+      "median_expanded_solved": 349.0,
+      "median_runtime_ms_all": 0.428556
+    },
+    "Greedy Best-First": {
+      "solved": 18,
+      "optimal_routes": 1,
+      "median_cost_ratio": 1.289526,
+      "mean_cost_ratio": 1.592582,
+      "worst_cost_ratio": 5.7,
+      "median_expanded_solved": 54.5,
+      "median_runtime_ms_all": 0.131242
+    },
+    "A*": {
+      "solved": 18,
+      "optimal_routes": 18,
+      "median_cost_ratio": 1.0,
+      "mean_cost_ratio": 1.0,
+      "worst_cost_ratio": 1.0,
+      "median_expanded_solved": 227.5,
+      "median_runtime_ms_all": 0.4259
+    }
+  }
+}
